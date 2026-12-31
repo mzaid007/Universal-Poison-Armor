@@ -218,7 +218,7 @@ You can use Universal Poison Armor directly in **Glama**:
    - In the chat prompt, reference the server with `@Universal Poison Armor` (e.g. *"@Universal Poison Armor sanitize this document for adversarial prompt injection"*).
 
 2. **Official Release & Container Deployment**:
-   - The repository includes [`glama.json`](file:///f:/Universal-Poison-Armor/glama.json) for verified maintainer authorization.
+   - The repository includes [`glama.json`](glama.json) for verified maintainer authorization.
    - Containerized releases (starting with `v1.0.0`) are automatically deployed and hosted via the [Glama Dockerfile Admin](https://glama.ai/mcp/servers/mzaid007/Universal-Poison-Armor/admin/dockerfile) with seamless `mcp-proxy` stdio bridging.
 
 ---
@@ -362,14 +362,14 @@ Universal Poison Armor is designed with an **adaptive transport resolver** that 
 
 ### 1. Glama MCP Hub
 Deploy and interact with Universal Poison Armor on [Glama](https://glama.ai/mcp/servers/mzaid007/Universal-Poison-Armor):
-1. Verified maintainer control enabled via [`glama.json`](file:///f:/Universal-Poison-Armor/glama.json).
+1. Verified maintainer control enabled via [`glama.json`](glama.json).
 2. One-click deploy & release via the [Glama Dockerfile Admin](https://glama.ai/mcp/servers/mzaid007/Universal-Poison-Armor/admin/dockerfile).
 3. Ready for immediate prompt testing and sanitization in [Glama Chat](https://glama.ai/chat).
 
 ### 2. CreateOS (NodeOps)
 Deploy directly via GitHub or CLI:
 1. Connect your repository to [CreateOS](https://createos.sh) dashboard or run `createos deploy`.
-2. CreateOS automatically detects [`mcp-tool.json`](file:///f:/Universal-Poison-Armor/mcp-tool.json) and exposes tools via SSE on port `8080`.
+2. CreateOS automatically detects [`mcp-tool.json`](mcp-tool.json) and exposes tools via SSE on port `8080`.
 3. Connect your agent to `https://<your-app>.nodeops.app/sse`.
 
 ### 3. mcphosting.io
